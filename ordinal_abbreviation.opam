@@ -1,9 +1,9 @@
 opam-version: "2.0"
 maintainer: "Jane Street developers"
 authors: ["Jane Street Group, LLC"]
-homepage: "https://github.com/janestreet/ordinal_abbreviation"
-bug-reports: "https://github.com/janestreet/ordinal_abbreviation/issues"
-dev-repo: "git+https://github.com/janestreet/ordinal_abbreviation.git"
+homepage: "https://github.com/public-release-reloaded/ordinal_abbreviation"
+bug-reports: "https://github.com/public-release-reloaded/ordinal_abbreviation/issues"
+dev-repo: "git+https://github.com/public-release-reloaded/ordinal_abbreviation.git#v0.18_preview.130.100+614+reloaded"
 doc: "https://ocaml.janestreet.com/ocaml-core/latest/doc/ordinal_abbreviation/index.html"
 license: "MIT"
 x-maintenance-intent: ["(latest)"]
